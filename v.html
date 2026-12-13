@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title> Лабараторная работа #1</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer> </script>
+</head>
+
+<body>
+    <button id="menuButton" aria-expanded="false">
+        Меню
+    </button>
+
+    <nav id="navigation">
+        <a href="#about">Обо мне</a>
+        <a href="#films">Фильмы</a>
+        <a href="#music">Музыка</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+
+    <div class="content">
+        <div class="content-left">
+            <h1 id="about"><em>О себе</em></h1>
+            <p><i>Город проживания: </i>Самара</p>
+            <p><i>Место обучения: </i>СГЭУ</p>
+            <p><i>Хобби: <i>теннис</p>
+            <p><i>Возраст: </i>18</p>
+
+            <h2 id="films"><em>Какие фильмы мне нравятся</em></h2>
+            <ul>
+                <li>Одиссея</li>
+                <li>Интерстеллар</li>
+            </ul>
+
+            <h2 id="music"><em>Какая музыка мне нравится</em></h2>
+            <ol>
+                <li>Любовь HD1080</li>
+                <li>династия</li>
+            </ol>
+
+            <h2 id="contact"><b>Как со мной связаться</b></h2>
+            <a href="https://t.me/jiharochkaa">Telegram</a>
+            <button id="myButton">Нажми меня</button>
+            <p id="result"></p>
+        </div>
+
+        <div class="content-right" >
+            <img src="kotik.jpg" alt="котик">
+        </div>
+
+
+        <h2>Форма обратной связи</h2>
+
+        <form id="contactForm" novalidate>
+
+            <label for="name">Имя:</label>
+            <input type="text" id="name" name="name">
+            <span class="error" id="nameError"></span>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email">
+            <span class="error" id="emailError"></span>
+
+            <label for="phone">Телефон:</label>
+            <input type="tel" id="phone" name="phone">
+            <span class="error" id="phoneError"></span>
+
+            <label for="message">Сообщение:</label>
+            <textarea id="message" name="message" maxlength="500"></textarea>
+            <p id="charCounter">0 / 500</p>
+            <span class="error" id="messageError"></span>
+
+            <label>
+                <input type="checkbox" id="consent" name="consent">
+                Согласие на обработку данных
+            </label>
+            <span class="error" id="consentError"></span>
+
+            <button type="submit">Отправить</button>
+            <p id="successMessage"></p>
+        </form>
+
+    </div>
+
+</body>
+</html>
